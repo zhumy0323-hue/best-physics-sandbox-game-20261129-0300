@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridgeworks — a physics sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="title">
+      <h1>Bridgeworks</h1>
+      <span class="sub">a physics sandbox — build it, break it, build it better</span>
+    </div>
+    <div id="levels" aria-label="Levels"></div>
+    <div class="topbtns">
+      <button id="pauseBtn">⏸ Pause (Space)</button>
+      <button id="resetBtn">↺ Reset (R)</button>
+      <button id="snapBtn">🧲 Snap: ON</button>
+      <button id="soundBtn">🔊 Sound: ON</button>
+    </div>
+  </header>
+
+  <div id="goalbar">
+    <strong id="levelName">Bridge the Gap</strong>
+    <span id="levelGoal"></span>
+  </div>
+
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="banner" style="display:none"></div>
+    <div id="errlog" aria-hidden="true"></div>
+  </div>
+
+  <div id="toolbar" aria-label="Build toolbar"></div>
+
+  <footer id="statusbar">
+    <span id="status"></span>
+    <span class="keys">Keys: 1–9 tools · Space pause · R reset · G snap · A/D drive · right-click erase · drag with ✋ to move parts</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+/* Bridgeworks — plain CSS, no external fonts or images. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #20242b;
+  color: #f2f2f2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#app { max-width: 1300px; margin: 0 auto; padding: 10px 12px 16px; }
+#topbar {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 4px 2px 10px;
+}
+.title h1 {
+  margin: 0; font-size: 28px; letter-spacing: 0.5px; color: #ffd76a;
+}
+.title .sub { font-size: 13px; color: #b9c2cc; }
+#levels { display: flex; gap: 8px; }
+.topbtns { display: flex; gap: 8px; margin-left: auto; }
+button {
+  background: #333a44; color: #f2f2f2; border: 1px solid #4a525e;
+  border-radius: 8px; padding: 8px 12px; font-size: 14px; cursor: pointer;
+}
+button:hover { background: #414a56; }
+button.active { background: #e4572e; border-color: #ff8a5c; color: #fff; }
+#goalbar {
+  background: #2b313a; border-radius: 8px; padding: 8px 12px; margin-bottom: 8px;
+  font-size: 14px;
+}
+#goalbar strong { color: #ffd76a; margin-right: 10px; }
+#stage { position: relative; }
+#game {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  background: #8ec9ee; cursor: crosshair;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.45);
+}
+#banner {
+  position: absolute; left: 50%; top: 18px; transform: translateX(-50%);
+  background: rgba(20, 28, 20, 0.92); color: #d9f7c4;
+  border: 2px solid #7bc96f; border-radius: 10px;
+  padding: 12px 18px; font-size: 17px; font-weight: 600;
+  max-width: 80%; text-align: center; pointer-events: none;
+}
+#errlog { display: none; }
+#toolbar {
+  display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px;
+  background: #2b313a; border-radius: 10px; padding: 10px;
+}
+#toolbar button { font-size: 14px; padding: 9px 12px; }
+#driveBtn { background: #2e7d32; border-color: #66bb6a; }
+#dropBtn { background: #b71c1c; border-color: #ef5350; }
+#statusbar {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-top: 10px; font-size: 13px; color: #c7cfd8;
+}
+#status { color: #ffd76a; font-weight: 600; }
